@@ -1,0 +1,7 @@
+#-- Comparaison querry oprators mongodb
+const booksList = await Book.find({price:{$eq: 30}})
+const booksList = await Book.find({price:{$ne: 30}})
+const booksList = await Book.find({price:{$lt: 30}})
+const booksList = await Book.find({price:{$lte: 30}})
+const booksList = await Book.find({price:{$gt: 30}})
+const booksList = await Book.find({price:{$gte: 30}})

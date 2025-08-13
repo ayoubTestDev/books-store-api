@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "firstname": "Christine",
+    "lastname": "Gross",
+    "nationality": "Benin",
+    "img": "image-author-1.png"
+  },
+  {
+    "id": 2,
+    "firstname": "Stephanie",
+    "lastname": "White",
+    "nationality": "Faroe Islands",
+    "img": "image-author-2.png"
+  },
+  {
+    "id": 3,
+    "firstname": "Amy",
+    "lastname": "Ryan",
+    "nationality": "Somalia",
+    "img": "image-author-3.png"
+  },
+  {
+    "id": 4,
+    "firstname": "Randy",
+    "lastname": "Baldwin",
+    "nationality": "Christmas Island",
+    "img": "image-author-4.png"
+  },
+  {
+    "id": 5,
+    "firstname": "Robert",
+    "lastname": "Nelson",
+    "nationality": "Cambodia",
+    "img": "image-author-5.png"
+  },
+  {
+    "id": 6,
+    "firstname": "Brenda",
+    "lastname": "Hill",
+    "nationality": "Guatemala",
+    "img": "image-author-6.png"
+  },
+  {
+    "id": 7,
+    "firstname": "Ashley",
+    "lastname": "Gutierrez",
+    "nationality": "Ukraine",
+    "img": "image-author-7.png"
+  },
+  {
+    "id": 8,
+    "firstname": "Dawn",
+    "lastname": "Allen",
+    "nationality": "Guinea-Bissau",
+    "img": "image-author-8.png"
+  },
+  {
+    "id": 9,
+    "firstname": "Jacob",
+    "lastname": "Wright",
+    "nationality": "Ukraine",
+    "img": "image-author-9.png"
+  },
+  {
+    "id": 10,
+    "firstname": "Trevor",
+    "lastname": "Cox",
+    "nationality": "Brunei Darussalam",
+    "img": "image-author-10.png"
+  }
+]
