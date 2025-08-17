@@ -6,7 +6,7 @@ const {
 } = require("../controllers/authorsContoller")
 
 // api/authors
-router.route(".").get(getAllAuthors)
+router.route("/").get(getAllAuthors)
                  .post(verifyTokenAndAdmin, createAuthor)
 
 // api/authors/:id

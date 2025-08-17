@@ -1,5 +1,6 @@
 const mongoose = require("mongoose")
 const Joi =require("joi")
+const pwdComplexity = require ("joi-password-complexity")
 
 const userSchema = new mongoose.Schema({
     email : {
@@ -39,7 +40,7 @@ function validateRegisterUser(obj){
     const schema = Joi.object({
         email : Joi.string().trim().min(5).max(30).required().email(),
         username : Joi.string().trim().min(2).max(30).required(),
-        password : Joi.string().trim().min(8).required(),
+        password : pwdComplexity.required(),
     })
 
     return schema.validate(obj)
@@ -60,10 +61,18 @@ function validateUpdateUser(obj){
     const schema = Joi.object({
         email : Joi.string().trim().min(5).max(30).email(),
         username : Joi.string().trim().min(2).max(30),
-        password : Joi.string().trim().min(8)
+        password : pwdComplexity.string()
     })
 
     return schema.validate(obj)
+}
+
+// Validate change pwd
+function validateChangePassword(obj) {
+  const schema = Joi.object({
+    password: Joi.string().trim().min(8).required(),
+  });
+  return schema.validate(obj);
 }
 
 
@@ -71,5 +80,6 @@ module.exports = {
     User,
     validateRegisterUser,
     validateLoginUser,
-    validateUpdateUser
+    validateUpdateUser,
+    validateChangePassword
 }
